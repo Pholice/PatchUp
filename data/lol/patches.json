@@ -53054,5 +53054,371 @@
       }
     ],
     "raw_text": "I’m a game designer, and I like to give you content // got some balance changes here, to help you with Mayhem’s event. / got some buffs and some nerfs for our stuff to meet intent // I'mma develop this game, I'm a game designer Hope you’ve all been enjoying the latest ARAM Mayhem release - “Journey to Stardom”! We’ve got quite a few changes to augments and fixes to bugs there, and on Summoner’s Rift we have another round of buffs to some pro suppressed champions like Corki & Rumble, some nerfs to some of our most-banned champions like Locke & Yasuo, and adjustments to make Doran’s Bow & Gluttonous Greaves less of the build for ADCs. For full details, check out below! Looking for more information on all things League of Legends? Check out our community-run wiki here! Wrong patch notes? You can find the TFT patch notes here! Austin \"Riot wroadie\" Wright Erika \"Riot Cashmiir\" Haas Steven \"Riot sternest\" EarnestPatch HighlightsTFT Standalone ClientHooray! TFT is all grown up! They’re officially moving to their own standalone client starting on November 4th, 2026. To accommodate their new home, you can expect this patch to be larger than usual. We are making sure that it’s as easy as clicking a button to swap between League of Legends and Teamfight Tactics whenever you want. Despite this upcoming separation, all existing Teamfight Tactics cosmetics will remain usable in League. The first batch of TFT-only Little Legends will arrive on December 1st, with December 15th marking the date of full separation for TFT cosmetics including emotes and icons. In a future patch, we'll be adding the option to fully opt out of TFT downloads in League patches. To make this possible, 26.22 will be a larger download than usual. For more information, read more here and we’ll see (some of) you on the Convergence!ChampionsAurelion SolThe majority of Aurelion Sol players have made it pretty clear that they would much rather rank up his Singularity (E) second over his Astral Flight (W) even though it’s a much weaker second max. We agree that his (E) is a very cool signature spell, so we’re giving him a buff there to help make doing the intuitive fun thing the right thing.E - SingularityTotal Magic Damage: 50 / 75 / 100 / 125 / 150 (+60% AP) over 5s ⇒ 50 / 80 / 110 / 140 / 170 (+60 / 65 / 70 / 75 / 80% AP) over 5sCorkiWe were cautious about Corki’s power level going into Worlds, but now (like Azir and Orianna), he has some more space to be better for everyone.R - Missile BarrageDamage: 90 / 170 / 250 (+85% bonus AD) ⇒ 100 / 190 / 280 (+90% bonus AD)Big One Damage: 180 / 340 / 500 (+170% bonus AD) ⇒ 200 / 380 / 560 (+180% bonus AD)KayleWe've seen Kayle's relevance decrease steadily from earlier this year as the game’s moved past the top lane shake up from role quests. We’re giving her a small bump to help out her early laning since we believe that top lane could use some more scaling options.Q - Radiant BlastCooldown: 12 / 11 / 10 / 9 / 8s ⇒ 10 / 9.5 / 9 / 8.5 / 8sR - Divine JudgmentCooldown: 160 / 120 / 80s ⇒ 140 / 110 / 80sLockeWhile Locke's performance in general is within reason, he's proven to be a much deeper champion than we initially expected and players who have reached that level of Locke play have shown him to still be clearly too strong, especially early game.Q - Ritual NailsStack Bonus Damage: 18 / 26 / 34 / 42 / 50 ⇒ 15 / 22 / 29 / 36 / 43Maximum Stack Damage: 75.6 / 109.2 / 142.8 / 176.4 / 210 ⇒ 63 / 92.4 / 121.8 / 151.2 / 180.6 W - Soul IgnitionDuration: 6s ⇒ 5sMaokaiMaokai has remained a very still tree this year, and has been almost entirely stuck in support. We’re buffing him in a way that helps out his top and jungle more.Q - Bramble SmashDamage: 75 / 120 / 165 / 210 / 255 (+2 / 2.5 / 3 / 3.5 / 4% Target Maximum Health) (+50% AP) ⇒ 75 / 120 / 165 / 210 / 255 (+2.5 / 3 / 3.5 / 4 / 4.5% Target Maximum Health) (+50% AP)MelThis patch, Mel is getting a midscope adjustment. You can read more about it here. For the spark notes version, she is having some power moved from early game to scaling, her W is being reworked into an Area-of-Effect missile destruction that retaliates rather than reflects effects, and her Q and R are getting adjustments to lower their cooldowns later on in the game so she can stack her passive to ever higher amounts.Base StatsHealth: 640 + 99/Level ⇒ 590 + 107/LevelMana: 480 + 28/Level ⇒ 455 + 38/LevelAR: +5.2/Level ⇒ +5.4/LevelAD: 54 + 3.3/Level ⇒ 52 + 3.3/LevelAS: 2.5%/Level ⇒ 2.75%/LevelPassive - Searing BrillianceBonus Damage Per Bolt: 8 - 30 (+4% AP) ⇒ 4 - 30 (+4% AP)First Stack Damage Against Minions: 50% Less ⇒ 45% LessQ - Radiant VolleyFirst Hit Damage: 60 / 85 / 110 / 135 / 160 (+55% AP) ⇒ 60 (+25% AP)Multi-Hit Damage: 5 / 7 / 9 / 11 / 13 (+5% AP) ⇒ 5 / 10 / 15 / 20 / 25 (+8% AP)Total Damage: 85 - 277 (+80 - 100% AP) ⇒ 85 - 285 (+65 - 97% AP)New - Now Refunds CD it hits an enemy champion at least once: 0.5s - 1.0s Refund (scaling with Champion Level)Mana Cost: 70 / 75 / 80 / 85 / 90 ⇒ 60 / 65 / 70 / 75 / 80Missile Speed: 3800 ⇒ 3200 (takes .047s longer to travel to max range)W - Rebuttal - ReworkedUnleashes a nova that expands to 400u Radius over 0.75 seconds. The nova destroys enemy projectiles and shields and grants move speed to Mel and Allies within. Destroyed missiles are retaliated against at the end of the nova.Retaliation Damage: 35 / 40 / 45 / 50 / 55 (+10% AP), reduced to 5 / 10 / 15 / 20 / 25 (+5% AP) for subsequent hits against the same enemy, up to 7 retaliations per enemy for a total of 65 - 205 (+40% AP)Shield: 80 / 110 / 140 / 170 / 200 (+70% AP) for 2 secondsMove Speed: 10 - 30% (scaling with Champion Level) for 2 secondsMana Cost: 100 / 80 / 60 / 40 / 0Cooldown: 30 / 28.5 / 27 / 25.5 / 24E - Solar SnareRoot Duration: 1.5 seconds ⇒ [0.8 - 1.6] / [0.85 - 1.75] / [0.9 - 1.9] / [0.95 - 2.05] / [1.0 - 2.2] seconds, increasing with distanceSlow Amount: 30% ⇒ 20 / 25 / 30 / 35 / 40%Mana Cost: 50 / 60 / 70 / 80 / 90 ⇒ 40 / 50 / 60 / 70 / 80R - Golden EclipseCooldown: 120 / 100 / 80 seconds ⇒ 120 / 90 / 60 secondsNaafiriAfter a series of nerfs earlier this year, Naafiri has largely fallen out of mid lane entirely and has been pretty mediocre in the jungle. We’re giving her a buff that should primarily help out her mid, bringing her role power closer to parity.Q - Darkin DaggersHeal: 45 / 60 / 75 / 90 / 105 (+40% bonus AD) ⇒ 55 / 70 / 85 / 100 / 115 (+45% bonus AD)W - The Call of the PackBonus Attack Damage: 20% ⇒ 22%RumbleSimilar to Corki, Rumble was tuned for pro play. This change should help out the average rumble a bit more than pros when they catch back up to the patch cycle.R - The EqualizerDamage per Second: 120 / 200 / 280 (+35% AP) ⇒ (+40% AP)Maximum Damage Ability Power Ratio: 175% AP ⇒ 200% APShenAlong with Maokai, Shen jungle has been pushed too far out of the meta. We were watching to see if some of the previous patches’ changes to help jungle tanks would bring him back up, but now we’re confident we can just buff him .Q - Twilight AssaultMonster Damage Modifier: 100 / 125 / 150 / 175 / 200 ⇒ 120 / 140 / 160 / 180 / 200SmolderOur buffs a few patches ago landed a bit softer than we expected, but he’s ended up with a good balance between his Crit and Caster builds, so we’re giving him a more generic buff this time. We also expect the Doran’s Bow nerf in this patch to help him out a bit.W - ACHOOO!Explosion Damage: 10 / 35 / 60 / 85 / 110 (+50% bonus AD) (+80% AP) ⇒ 25 / 50 / 75 / 100 / 125 (+50% bonus AD) (+80% AP)ThreshDespite our prior nerf, Thresh has remained at the very top of the support pecking order for top tier players, so it’s time for another.Base StatsAttack Damage: 56 ⇒ 54R - The BoxDamage: 250 / 400 / 550 (+100% AP) ⇒ 200 / 350 / 500 (+100% AP)ViktorLast patch's nerf to Viktor hit him harder than we expected - but we are happy about the impact it had on his early game bullying, so we are buffing him back in scaling.Base StatsHealth Growth: 100/Level ⇒ 105/LevelR - Arcane StormConjure Damage: 100 / 175 / 250 (+50% AP) ⇒ 100 / 175 / 250 (+60% AP)YasuoWe were on the fence last patch with whether Yasuo would also need a nerf like Yone, but he's also continued growing in winrate as players migrate to crit builds and banrate reflecting that so he's getting the same treatment.Q - Steel TempestDamage: 20 / 45 / 70 / 95 / 120 (+105% total AD) ⇒ 20 / 45 / 70 / 95 / 120 (+100% total AD)ZaahenZaahen is living up to his scaling fantasies, but hasn’t had enough to do in lane. This should make his early scrapping and skirmishing much more satisfying.Q - The Darkin GlaiveCooldown: 10 / 9 / 8 / 7 / 6s⇒ 8 / 7.5 / 7 / 6.5 / 6sItemsDoran's BowWe’re nerfing Doran's Bow by a minor amount, as it’s settled into a spot that is slightly but clearly too strong, resulting in marksmen that we expect to be leaning towards Doran's Blade instead being almost purely Doran's Bow users.Attack Damage: 8 ⇒ 7Overlord's BloodmailOverlord's should be one of the premier juggernaut capstone items, but outside of Sett hasn't been able to carry enough power to justify greeding for. We are adjusting Overlords in a way that should be a net buff for most other users while hopefully not ballooning its power level too far on Sett, who benefits the most from the Retribution passive because of synergy with his Haymaker (W).Attack Damage: 30 ⇒ 40Retribution: +0 - 12% total AD, based on % Missing Health ⇒ +0 - 10% total AD, based on % Missing HealthARAM: MayhemHello Superstars! This patch, we’re lowering the power of some new augments on the scene, buffing some survivability augments, and fixing a bunch of bugs. We’ve been monitoring the explosiveness of combat in the new update and want to alleviate some of the more frustrating situations. Fighters have become exceptionally good at closing out games and poke dominates early in the most recent update while tanks have been struggling. We’re aiming to bring down the power of some of the augments that have been making tanks feel so fragile like Take ‘Em Down Down Down and Weapon of Destiny. We’re also bringing up the power of survivability augments like Soul Eater and Stay Resolute. We're looking at overall burst and game pacing right now to make sure things don’t feel too snowbally. The stage crews have also finished setting up on Butcher’s Bridge and Koeshin’s Crossing so both of those maps will be back in the rotation with Headliner performances. With Worlds in full swing, the last page of the Journey to Stardom is now accessible. Complete all the missions and make your way to the Worlds stage to earn all the rewards! Two new augments are also joining the fray including one based on a classic World’s Anthem that’ll definitely make your enemies remember you. As always, thank you for playing and for all your feedback!ChampionsHecarimAbility Haste: 10 ⇒ 0AugmentsArmored ImpactDamage: 50 - 125 + 250% bonus Armor ⇒ 25 - 125 + 220% bonus ArmorBEES!!!Base Damage Scaling: 75 - 200 + 150% bonus AD + 70% total AP ⇒ 75 - 140 + 150% bonus AD + 70% total APHive Travel Time: .75s ⇒ 1.1sBrass BlastCooldown: 75s ⇒ 50s REMOVED Minion Damage: RemovedCrimson CobaltMark VFX: Visible to all players ⇒ Visible only to the augment ownerOne Hit Wonder NEW Effect: [Ability] gains increased damage based on your Ability Haste but no longer benefits from Ability Haste.Ravenous BindBonus Health Heal Ratio: .1 ⇒ .12Base Heal: 50 - 200 ⇒ 75 - 300RISE! NEW Effect: Killing enemy champions with your Ultimate resets the cooldown, up to 3 times.Squishy Slappy GrabShield per Pulled Target: 50 - 200 + 50% bonus Armor + 50% bonus Magic Resistance ⇒ 100 - 300 + 70% bonus Armor + 70% bonus Magic ResistanceSoul EaterHealth Gain per Stack: 20 ⇒ 30Stay ResoluteArmor and Magic Resistance per Ability Hit: Level 1 / 7 / 11 - 1 / 2 / 3 ⇒ Level 1 / 11 - 2 / 3Take 'Em Down Down DownFive-Hit Proc Damage: (15 + 5% bonus Attack Speed + 0.15% total Ability Haste)% Missing Health ⇒ 17% Missing HealthTitan’s ResolveStacks of Juggernauting required for each Juggernauting level: 10 ⇒ 7Weapon of DestinyFlat Armor Penetration Scalar: 35 ⇒ 20Flat Magic Penetration Scalar: 25 ⇒ 15Percent Armor Penetration Scalar: 0.25 ⇒ 0.15Percent Magic Penetration Scalar: 0.15 ⇒ 0.09SystemsButcher's Bridge and Koeshin's Crossing: Unavailable ⇒ EnabledBugfixesFixed a bug where using Get Jinxed when killed by the fountain turret caused the player to not be able to move.Fixed a bug where Jeweled Gauntlet was not giving the correct Critical Strike chance with escAPADe and ADAPt.Fixed the tooltip for the Bee Band headliner to match its effect in game.Fixed a bug with Crimson Cobalt where some champion’s empowered basic attacks were not consuming the mark.Fixed a bug where the Pentakill headliner was not offering an upgrade to Udyr’s ultimate at level 18.Fixed a bug where Karma’s Mantra empowered abilities were not counting towards damage for the Ultimate Damage K/DA band mission.Fixed a bug where some Superstar mission descriptions were not properly displaying.Fixed a bug where Mosh Monster’s slowing effect persisted after death.Fixed a bug where Weapon of Destiny would swap which item is empowered if the empowered item transforms.ClassicOur penultimate content patch arrives with three new old champions to play. Up first, winner of Council Vote #2, Volibear! Run down your enemies, fear nearby minions, and take a bite out of crime. Swain also makes his re-entrance, full of bird-fueled mayhem. And finally, Elise, while not particularly different, has a lot of single-target damage with which to lay waste to her opposition. We’ve also got a bigger balance patch than usual, taking aim at some of the game’s largest outliers on both the top and bottom end. Yes, Janna, your time has come.Champions NEW - VolibearThis version of Volibear was active from 2011 to 2018, before his E got the knock-back and anti-dash synergy. He’s a tanky melee fighter who excels in sustained combat before finally dealing a significant burst of damage to low-health enemies.Passive - Chosen of the Storm: When reduced to low health, Volibear heals for a portion of his maximum health over time. This effect has a long cooldown.Q - Rolling Thunder: Volibear gains bonus movement speed, increased while running toward enemy champions. His next attack deals bonus damage and flips his target over his head.W - Frenzy: Volibear passively gains stacking bonus attack speed on-attack. While at max stacks, Frenzy can be activated to deal high single-target damage, increased based on their missing health.E - Majestic Roar: Volibear damages and slows nearby enemies. Minions and monsters are additionally feared.R - Thunder Claws: Volibear harnesses the power of the storm for several seconds, causing all basic attacks to inflict chain lightning. NEW - SwainThis version of Swain was active from 2010-2016, where he received a minor rework. If you never experienced the glory of the Laser Bird, now is your time!Passive - Carrion Renewal: Swain recoups some mana every time he kills an enemy.Q - Decrepify: Swain sics his raven on a target enemy, slowing and dealing damage over time while they remain in range.W - Nevermove: After a brief delay, Swain damages and roots all enemies in a small area.E - Torment: Swain afflicts an enemy with Torment, dealing damage over time and causing them to take increased damage from him. Unlike most other damage amps, this also impacts true damage, like Ignite.R - Ravenous Flock: Swain transforms into a giant raven, consuming increasing amounts of mana while transformed. In this state, he releases lesser ravens to damage enemies and return to heal Swain based on the damage they dealt. NEW - EliseElise hasn’t changed too much over the years, but this older version put a lot more power into her Q spells. She is seriously bursty and an incredibly potent top laner with all her health-based damage. Make sure to stack some magic pen!Passive - Spider Swarm: While in human form, abilities that hit enemies store a Spiderling, up to a cap. In spider form, Elise releases these Spiderlings to attack nearby enemies.Q - Neurotoxin / Venomous Bite: In human form, Elise spits neurotoxin that deals bonus damage based on her target’s current health. In spider form, Elise and her Spiderlings lunge at an enemy and deal bonus damage based on their target’s missing health.W - Volatile Spiderling / Skittering Frenzy: In human form, Elise releases a volatile spiderling that explodes on the first enemy it hits, dealing damage in an area. In spider form, Elise and her Spiderlings gain bonus attack speed and heal Elise on-hit.E - Cocoon / Rappel: In human form, Elise fires a cocoon that stuns the first enemy it hits. In spider form, Elise and her Spiderlings rappel into the air, becoming untargetable. She can then re-cast Rappel to descend upon her choice of target.R - Human Form / Spider Form: Elise transforms back and forth between human form and spider form. In human form she’s ranged. In spider form, she is melee and deals bonus damage on-hit.AatroxWe didn’t update Aatrox’s passive cooldown properly in the last patch and an unrelated bug slipped in that prevented him from doing anything with his ultimate-empowered attacks. We fixed the auto-attack bug with a day-1 micropatch but the cooldown change was tooltip only until now.P - Blood WellCooldown: 225 ⇒ 225/200/175/150 (for real this time)Q - Dark FlightFailure to Land: Fixed a bug from 2013 where the ability would occasionally fail to affect enemies after max-range casts.R - MassacreAttacks: Fixed a bug where Aatrox’s basic attacks did nothing during his ultimate. (Fixed in a day-1 micropatch)AmumuWith bug fixes and balance changes combined, Amumu has wound up as one of the game’s strongest junglers. We’re here to tap him back down to where a straightforward fast-farming jungler is meant to rest. We’re reverting some of our earlier buffs and pulling another one from history to bring down his team-wiping AoE power.Passive - Cursed TouchMagic Resistance Shred: 15 / 25 / 35 ⇒ 15 / 20 / 25 (Levels 1 / 7 / 13)Q - Bandage TossDamage: 80 / 140 / 200 / 260 / 320 ⇒ 80 / 130 / 180 / 230 / 280R - Curse of the Sad MummyCooldown: 150 / 130 / 110s ⇒ 170 / 145 / 120sEvelynnEvelynn has fallen off as time went on and now looks like one of the weaker junglers, so we’re here to give her a boost. We’re undoing her Hate Spike damage nerf to ensure she can keep up with everyone else.Q - Hate SpikeBase Damage: 40 / 55 / 70 / 85 / 100 ⇒ 40 / 60 / 80 / 100 / 120EzrealAP Ezreal has never quite hit the mark so it’s time for buffs. As AD Ezreal is doing just fine, we’re delivering simple AP ratio buffs and playing up his healer alternate playstyle since it’s so unique to this version of the champion.W - Essence FluxAbility Power Ratio: 60% ⇒ 80%Healing Effectiveness: 50% ⇒ 70%E - Arcane ShiftAbility Power Ratio: 75% ⇒ 80%FiddlesticksFiddlesticks, like any good scarecrow, is outstanding in his field. Well, fields. He’s a great jungler and support, so we’re going to prune some power from both. With how much his E’s mana cost goes up with rank, we want to make sure ranking it is valuable, but he otherwise outputs too much damage too quickly.E - Dark WindDamage per Bounce: 65 / 85 / 105 / 125 / 145 + 45% AP ⇒ 50 / 75 / 100 / 125 / 150 + 45% APGangplankGangplank is still one of the game’s weakest top laners and junglers, so we’re back for more buffs. While some of these may feel a little scattershot, they’re all period-accurate buffs and reverted-nerfs from before his subsequent 2015 rework. The only novel changes here are to his base stats, where we hope to make him more resilient and allow him to play bruiser builds in addition to crit burst.Base StatsBase Health Regeneration: 5 ⇒ 7Health per Level: 81 ⇒ 89Passive - Grog-Soaked BladeMaximum Stacks: 3 ⇒ 4Q - ParrrleyMana Cost: 50 / 55 / 60 / 65 / 70 ⇒ 40 / 45 / 50 / 55 / 60R - Cannon BarrageCooldown: 120 / 115 / 110s ⇒ 120 / 110 / 100sJannaJanna has been an extreme top performer for a while so it’s time to bring her down to size. We aim to keep her global passive intact, but want to make sure it’s not so dominant that it crushes other lanes' interactions.Passive - TailwindGlobal Bonus Movement Speed: 3% ⇒ 2%MordekaiserMordekaiser had a few bugs when he came out last patch, and while we fixed many of them in a micropatch, some of them took a while. Here’s a full recounting of bugfixes from our micropatches and the ones coming out today.Base StatsAttack Timing: Attacks now come out approximately 70% faster. This was fixed about 1 week after his releaseR - Children of the GravePet Bonus Attack Damage: 75% of the target’s Attack Damage ⇒ 75% of Mordekaiser’s Attack DamageStructure Crits: Pets no longer can critically strike structures.Bonus Damage to Inhibitors and the Nexus: 75% (This was true in 2013, too!) ⇒ 0%NamiNami didn’t make the cut for buffs in her initial patch but as time has gone on, she’s floundering. She doesn’t have any historical buffs or nerfs to key into before the Preseason Four support update, so we’re creating some novel changes. In the interest of experimentation, we’re playing up her ability to deal a lot of damage if she can land everything and optimize for it. And hey, how about Mid Nami?Q - Aqua PrisonDamage: 75 / 130 / 185 / 240 / 295 + 65% AP ⇒ 90 / 145 / 200 / 255 / 310 + 100% APW - Ebb and FlowDamage Reduction per Bounce: 30% ⇒ 15% (Healing reduction unchanged at 15%)OlafOlaf hasn’t quite kept up with other top laners or junglers so we want to play up his strong sustained damage. As with most of our balance changes, we’re digging up changes from his 2011 and 2012 history.W - Vicious StrikesBonus Attack Damage: 7 / 14 / 21 / 28 / 35 ⇒ 10 / 17 / 24 / 31 / 38E - Reckless SwingCooldown: 9 / 8 / 7 / 6 / 5s ⇒ 8 / 7 / 6 / 5 / 4sRammusRammus is the third of the top-performing junglers, so we’re digging up his past to bring him down to size. The armor nerf should do most of the heavy lifting here, as it impacts both his attack damage and W return damage.Base StatsBase Armor: 28.8 ⇒ 25Attack Damage per Level: 3.5 ⇒ 2.75ItemsHealth and Mana PotionsBug Fix: Fixed a bug where Health and Mana Potions had no buff text.Shushei’s Mana JugBug Fix: Fixed a bug where Shushei’s Mana Jug triggered on Clone takedown.Statikk ShivBug Fix: Fixed a bug where Statikk Shiv no longer procced for Kayle after using Righteous Fury (E).Wit’s EndBug Fix: Fixed a bug where Wit’s End failed to maintain 4 stacks.Classic Pass ProgressHey folks! We made a mistake on the configuration of this act’s Classic Pass, and this made progress to acquire Classic Pass tokens slower than intended. We’ve corrected the issue, and are additionally buffing per-game token grants by 50% for the remainder of Classic’s run.BugfixesFixed a bug where Aatrox’s R attacks did not play a critical strike animation.Fixed a bug where Aatrox’s passive cooldown did not scale with level.Fixed a bug where Anivia’s resistances did not change while she was in Egg Form.Fixed a bug where Caitlyn’s Yordle Snap Trap (W) expiration animation was missing.Fixed a bug where Master Yi’s Double Strike (P) second strike hit through Blind.Fixed a bug where Sivir’s Spell Shield (E) did not block Ezreal’s Mystic Shot (Q).Fixed a bug where Classic Kayle failed to perform the critical hit animation when scoring a critical strike.Fixed a bug where Classic Miss Fortune’s Make It Rain (E) and Basic Attack fire VFX appeared on the ground instead of on the tips of her pistols.Fixed a bug where Kayle’s Holy Fervor (P) tooltip stated that Ability Power was granted by Bonus Attack Damage.Fixed a bug where Nunu’s Absolute Zero (R) was visible to enemies while Nunu was hidden in brush.Fixed a bug where Yorick’s Spectral Ghoul disappeared before the end of its death animation.Fixed a bug where Oracle Elixir’s Sparkle VFX was offset from the icon on multiple champions.Fixed a bug where Nunu’s Absolute Zero (R) displayed both a green and red outline to opponents.Fixed a bug where Morgana’s Black Shield (E) Shield VFX displayed in an offset position.Fixed a bug where Shield VFX were too large when cast on Shyvana’s Dragon Form (R).Fixed a bug where Janna’s Eye of the Storm (E) Shield VFX was positioned too low on certain allied champions.Fixed a bug where Caitlyn’s Oracle Elixir Pink Sparkle VFX was missing.Fixed a bug where Xin Zhao’s Oracle Elixir Pink Sparkle VFX appeared below the character model.Bugfixes & QoL ChangesFixed a bug where Aurora's (R) was blockable by Samira (W)Fixed a bug where Quinn’s (R) will deal double the damage when she gains (R) from recalling or respawning.Fixed a bug where Hail of Blades would be inconsistent on Ekko.Fixed a bug where Viego may miss out on a jungle treat if he transforms into an enemy champion when it's granted.Fixed a bug where Renekton would cancel abilities after comboing with R by right clicking at the same time.Fixed a bug where Sion’s (R), Briar (R), and Kled (R) SFX were not audible in Spectator Mode.Fixed a bug where Kog’Maw’s (W) ability would deal damage to structures if cast while an auto is midair.Upcoming Skins & ChromasThe following skins will be released in this patch:K/DA Firestarter Ahri / K/DA Firestarter Evelynn / K/DA Firestarter Kai'SaK/DA Firestarter Ignition AkaliK/DA Hitmaker EvelynnPrestige Classic Baron Kog'MawThe following chromas will be released this patch:Music Fan Gragas (FIRESTARTER)Prestige Classic Baron Kog'Maw (Vivid)"
+  },
+  {
+    "version": "26.23",
+    "date": "2026-11-17",
+    "locale": "en-us",
+    "url": "https://www.leagueoflegends.com/en-us/news/game-updates/league-of-legends-patch-26-23-notes",
+    "fetched_at": "2026-11-18T00:08:50.091Z",
+    "parser_version": "lol-v1",
+    "content_hash": "24d999459c92d8fb",
+    "sections": [
+      {
+        "title": "Team Voice Chat",
+        "items": [
+          "Team Voice is enabled during champion select and while in-game. Players can be in both Party & Team Voice channels simultaneously.",
+          "Team Voice is available in all queues except for Classic.",
+          "Team Voice can only be used with push-to-talk transmission. The default key for Team Voice PTT is \"C\", with Character Info moved to \"Z\" and expanding chat history moved to \"Ctrl + Z\". If these keys are already manually bound, they will not be overwritten, and settings will need to be configured manually.",
+          "Five voice skins powered by Voicemod are included: Markus, Bexter, Tarys, Raghul, and Jayra. Voice skins are optional modifications that change how others hear you. When enabled, they can be applied to just team voice, or both party and team voice together.",
+          "Ignore shotcalls from Raghul at your own peril.",
+          "Added noise suppression to League's voice offerings, defaulted to on.",
+          "Input gain calibration has been added to the voice option menu in the client. When testing local playback, adjust your microphone's physical position and gain until the calibration ring is inside the shaded area and glows gold. You can also sample how you will sound with voice skins!",
+          "A report option for voice comms abuse has been added to all reporting menus.",
+          "Players who are below Honor level 3 or voice restricted from a penalty will be able to join Team Voice to listen , but will not be able to speak in it."
+        ]
+      },
+      {
+        "title": "R - Summon: Tibbers",
+        "items": [
+          "Tibbers Health: 1150 - 3500 (Scaling with Champion Level) (+50% AP) ⇒ 1275 - 4000 (Scaling with Champion Level) (+50% AP) (+150% Bonus HP)",
+          "Tibbers Aura Damage per Second: 8 / 12 / 16 (+4% AP) ⇒ 10 / 15 / 20 (+4% AP)",
+          "Tibbers Attack Damage: 30 / 45 / 60 (+10% AP) ⇒ 30 / 50 / 70 (+10% AP)"
+        ]
+      },
+      {
+        "title": "Base Stats",
+        "items": [
+          "Attack Range: 525 ⇒ 550"
+        ]
+      },
+      {
+        "title": "W - Arise!",
+        "items": [
+          "On Hit / Attack Damage Ratio: 50% ⇒ 67%"
+        ]
+      },
+      {
+        "title": "Q - Cosmic Binding",
+        "items": [
+          "Damage: 80 / 120 / 160 / 200 / 240 (+80% AP) ⇒ 80 / 125 / 170 / 215 / 260 (+100% AP)"
+        ]
+      },
+      {
+        "title": "W - Essence Flux",
+        "items": [
+          "Damage: 80 / 135 / 190 / 245 / 300 (+100% bonus AD) (+90% AP) ⇒ 80 / 135 / 190 / 245 / 300 (+115% bonus AD) (+100% AP)"
+        ]
+      },
+      {
+        "title": "R - Trueshot Barrage",
+        "items": [
+          "Champion Damage: 350 / 550 / 750 (+100% bonus AD) (+110% AP) ⇒ 350 / 600 / 850 (+110% bonus AD) (+120% AP)"
+        ]
+      },
+      {
+        "title": "W - Shield of Durand",
+        "items": [
+          "Shield Amount (Also affects R): 7.5 / 9 / 10.5 / 12 / 13.5% of his Max HP ⇒ 8 / 11 / 14 / 17 / 20% of his Max HP"
+        ]
+      },
+      {
+        "title": "Q - Boomerang Throw",
+        "items": [
+          "Mini Damage: 5 / 45 / 85 / 125 / 165 (+125% AD) ⇒ 5 / 45 / 85 / 125 / 165 (+135% AD)",
+          "Mega Damage: 45 / 90 / 135 / 180 / 225 (+140% AD) ⇒ 45 / 90 / 135 / 180 / 225 (+150% AD)"
+        ]
+      },
+      {
+        "title": "W - Path Maker",
+        "items": [
+          "Mana: 45 / 50 / 55 / 60 / 65 ⇒ 45",
+          "Base Damage: 45 / 75 / 105 / 135 / 165 ⇒ 45 / 85 / 125 / 165 / 205",
+          "All Out Charge Time Damage Increase: 10 / 27.5 / 45 / 62.5 / 80% damage ⇒ 10 / 26.25 / 42.5 / 58.75 / 75% damage"
+        ]
+      },
+      {
+        "title": "Q - Sigil of Malice",
+        "items": [
+          "Ability Power Ratio (Both Initial and Mark): 40% AP ⇒ 35% AP"
+        ]
+      },
+      {
+        "title": "Q - Alpha Strike",
+        "items": [
+          "Damage: 20 / 40 / 60 / 80 / 100 (+70% AD) ⇒ 20 / 40 / 60 / 80 / 100 (+60% AD)",
+          "Maximum Single Target Damage: 35 / 70 / 105 / 140 / 175 (+122.5% AD) ⇒ 35 / 70 / 105 / 140 / 175 (+105% AD). Reminder that this can also Critically Strike for bonus damage."
+        ]
+      },
+      {
+        "title": "Q - Radiant Barrage",
+        "items": [
+          "Subsequent Bolt Damage: 5 / 10 / 15 / 20 / 25 (+8% AP) ⇒ 6 / 11 / 16 / 21 / 26 (+9% AP)",
+          "Maximum Damage: 85 / 120 / 165 / 220 / 285 (+65 / 73 / 81 / 89 / 97% AP) ⇒ 90 / 126 / 172 / 228 / 294 (+70 / 79 / 88 / 97 / 106% AP)"
+        ]
+      },
+      {
+        "title": "W - Rebuttal",
+        "items": [
+          "Shield: 50 / 80 / 110 / 140 / 170 (+50% AP) ⇒ 50 / 90 / 130 / 170 / 210 (+50% AP)",
+          "Retaliation: 35 / 40 / 45 / 50 / 55 (+10% AP) ⇒ 35 / 45 / 55 / 65 / 75 (+10% AP)"
+        ]
+      },
+      {
+        "title": "E - Scatter the Weak",
+        "items": [
+          "Mana Cost: 50 ⇒ 60",
+          "Cooldown: 15 ⇒ 17 / 16.5 / 16 / 15.5 / 15"
+        ]
+      },
+      {
+        "title": "R - Life Form Disintegration Ray",
+        "items": [
+          "Total Damage: 450 / 700 / 925 ⇒ 450 / 700 / 950"
+        ]
+      },
+      {
+        "title": "E - Relentless Force",
+        "items": [
+          "Damage: 10 / 30 / 50 / 70 / 90 (+110% AD) (+100% AP) ⇒ 10 / 35 / 60 / 85 / 110 (+110% AD) (+100% AP)"
+        ]
+      },
+      {
+        "title": "Firmament Unique",
+        "items": [
+          "Bonus Damage: [9% || 7%] target's current hp ⇒ [8% || 6%] target's current hp"
+        ]
+      },
+      {
+        "title": "Champions",
+        "items": [
+          "Passive - Mercy: Talon's basic attacks deal increased damage to crowd controlled enemies",
+          "Q - Noxian Diplomacy: Talon's next attack deals bonus damage. If they're a champion, they additionally take bonus damage over time.",
+          "W - Rake: Talon throws out blades in a cone that damage and slow enemies on the way out and back in",
+          "E - Cutthroat: Talon blinks behind his target. If they're an enemy, they're briefly silenced and he deals bonus damage to them for several seconds",
+          "R - Shadow Assault: Talon turns invisible and sends out a ring of blades that damage all enemies around him. For the next few seconds he gains increased movement speed. Reactivating R or taking any offensive action removes the invisibility and pulls the blades back in, damaging enemies they hit.",
+          "Passive - Monkey's Agility: Casting an ability gives Udyr a stack of Monkey's Agility, which gives him bonus movement and attack speed, up to a cap",
+          "Q - Tiger Stance: Udyr gains bonus attack speed for a short time and his first attack will deal bonus damage over time. While maintaining Tiger Stance, his attacks deal bonus damage.",
+          "W - Turtle Stance: Udyr gains a shield. While maintaining Turtle Stance, he has bonus life steal",
+          "E - Bear Stance: Udyr gains a burst of movement speed and can run through units. While maintaining Bear Stance, his first attack against each enemy will stun them. He can stun them again after a few seconds.",
+          "R - Phoenix Stance: Udyr surrounds himself in flames for a few seconds, damaging nearby enemies. While maintainingPhoenix Stance, his first attack, and every third attack thereafter, damages all enemies in a cone in front of him.",
+          "Passive - Zaun-Touched Bolt Augmenter: Urgot's attacks and Q debuff enemies he hits, reducing their damage for several seconds",
+          "Q - Acid Hunter: Urgot fires a missile that damages the first enemy it hits. If it's aimed at an enemy afflicted with his E, it becomes heat-seeking instead of a skillshot.",
+          "W - Terror Capacitor: Urgot gains a shield. While it holds, his attacks and Q slow enemies.",
+          "E - Noxian Corrosive Charge: Urgot lobs a grenade that explodes to debuff enemies in the area, damaging them and shredding their armor over several seconds.",
+          "R - Hyper-Kinetic Position Reverser: Urgot channels onto an enemy, suppressing them and gaining bonus resists. If the channel completes, they swap places and his enemy is slowed for a few seconds.",
+          "Passive - Ascended Form: Xerath gains a portion of his ability power as bonus armor",
+          "Q - Arcanopulse: Xerath fires a beam of enemy, damaging all enemies in a line",
+          "W - Locus of Power: Xerath locks himself in place, gaining bonus magic penetration and bonus range on his abilities. If he inputs a move command, he ends Locus of Power and gains a short burst of movement speed.",
+          "E - Mage Chains: Xerath damages and debuffs a target enemy. Landing a spell on a marked enemy stuns them.",
+          "R - Arcane Barrage: Xerath blasts enemies in an area nearby. Arcane Barrage can be cast three times before going on cooldown.",
+          "Restored voice-over to Swain's basic attacks and spell casts",
+          "Swain no longer reveals himself from fog of war during his R - Ravenous Flock",
+          "Fixed Swain looking weird during knock-up crowd control",
+          "Fixed Swain's Q - Decrepify having incorrect VFX",
+          "Volibear's E - Majestic Roar is no longer visible in fog of war",
+          "Restored voice-over to Elise's human form abilities",
+          "Fixed Elise looking weird during stun and knock-up crowd control",
+          "Fixed Hecarim's E - Devastating Charge missing part of its SFX",
+          "Fixed Yorick's R - Omen of Death having incorrect VFX"
+        ]
+      },
+      {
+        "title": "Champions",
+        "items": [
+          "Damage Taken: 110% ⇒ 105%",
+          "Tenacity: 20% ⇒ 10%",
+          "Damage Taken: 100% ⇒ 105%",
+          "Damage Taken: 97% ⇒ 100%",
+          "Damage Dealt: 105% ⇒ 100%",
+          "Shield Modifier: 80% ⇒ 100%",
+          "Damage Dealt: 93% ⇒ 95%",
+          "Damage Taken: 105% ⇒ 100%",
+          "Total Attack Speed Increase: 2.5% ⇒ 0%",
+          "Damage Taken: 97% ⇒ 100%",
+          "Damage Dealt: 105% ⇒ 100%",
+          "Damage Taken: 100% ⇒ 105%",
+          "Damage Taken: 120% ⇒ 110%"
+        ]
+      },
+      {
+        "title": "Augments",
+        "items": [
+          "Damage: 50 - 200 + 50% AD + 30% AP ⇒ 50 - 175 + 40% AD + 25% AP",
+          "Basic Attack Damage Percent: 50 - 100% ⇒ 60%",
+          "Cooldown: 90s ⇒ 70s"
+        ]
+      },
+      {
+        "title": "Headliners",
+        "items": [
+          "Prismatic Anvil: Capped at 1 per team per game",
+          "Bonus Experience: 30% ⇒ 60%"
+        ]
+      },
+      {
+        "title": "Bugfixes",
+        "items": [
+          "Fixed a bug where Pantheon could ignore the pullback effect of Totentanz.",
+          "Fixed a bug where Arcane Axiom was granting cooldown refund for ultimates that were not yet on cooldown.",
+          "Fixed a bug where OK Boomerang was properly firing.",
+          "Fixed a bug where Kindred would not receive the shield from Final Form.",
+          "Fixed a bug where Yun Tal Wildarrows would not gain increased critical strike chance with Weapon of Destiny.",
+          "Fixed a visual bug with the Bilgewater cannon and certain champions.",
+          "Fixed a bug where Kled would get more haste than intended from Dashing.",
+          "Fixed a bug where Nidalee could use Javelin Toss while in Cougar Form with Missile Split.",
+          "Fixed a bug where Fiddlesticks Effigies were permanent with Glass Cannon.",
+          "Fixed a bug where Syndra's Scatter the Weak did not work with Skilled Sniper.",
+          "Fixed a bug where Anivia Q could be casted with no cooldown with Skilled Sniper.",
+          "Fixed a bug with Circle of Death not dealing full damage if the user has omnivamp.",
+          "Fixed a bug with the tooltip of ADAPt.",
+          "Fixed a bug where Weapon of Destiny could not apply to unique items like Wooglet's Witchcap.",
+          "Fixed a visual bug where certain dragon soul augments were missing VFX.",
+          "Fixed a bug where Fire Fox has incorrect damage tooltips."
+        ]
+      },
+      {
+        "title": "Champions",
+        "items": [
+          "Damage Dealt: 110% ⇒ 105%",
+          "Damage Taken: 90% ⇒ 100%"
+        ]
+      },
+      {
+        "title": "R - Summon: Tibbers",
+        "items": [
+          "Tibbers Aura Base Damage: 15 / 20 / 25 ⇒ 10 / 15 / 20 (This now matches SR tuning)"
+        ]
+      },
+      {
+        "title": "W - Arise!",
+        "items": [
+          "Bonus Attack Damage Ratio: 0% ⇒ 30%"
+        ]
+      },
+      {
+        "title": "R - Endless Banquet",
+        "items": [
+          "Ability Power Ratio per Stack: 0% ⇒ 1%"
+        ]
+      },
+      {
+        "title": "Passive - Concussive Blows",
+        "items": [
+          "Stun Duration: 1.25 / 1.5 / 1.75s ⇒ 1 / 1.25 / 1.5s"
+        ]
+      },
+      {
+        "title": "R - Feast",
+        "items": [
+          "Health per Stack: 100 / 150 / 200 ⇒ 80 / 120 / 160"
+        ]
+      },
+      {
+        "title": "Q - Reaping Slash",
+        "items": [
+          "Maximum Health Bonus Attack Damage Ratio: 2.5 ⇒ 1.5"
+        ]
+      },
+      {
+        "title": "Q - Glitterlance",
+        "items": [
+          "Second Hit Damage: Reduced by 25% ⇒ Increased by 25%"
+        ]
+      },
+      {
+        "title": "W - Ebb and Flow",
+        "items": [
+          "Damage Ability Power Ratio: 65% ⇒ 50%",
+          "Base Damage: 30 ⇒ 25",
+          "Base Heal: 40 ⇒ 30"
+        ]
+      },
+      {
+        "title": "Q - High Note",
+        "items": [
+          "Ability Power Ratio: 40% ⇒ 50%"
+        ]
+      },
+      {
+        "title": "W - Seismic Bastion",
+        "items": [
+          "Cooldown: 9 / 8.75 / 8.5 / 8.25 / 8s ⇒ 9 / 8 / 7 / 6 / 5s"
+        ]
+      },
+      {
+        "title": "W - Aria of Perseverance",
+        "items": [
+          "Heal Ability Power Ratio: 30% ⇒ 20%"
+        ]
+      },
+      {
+        "title": "E - Dazzle",
+        "items": [
+          "Cooldown: 19 / 17.5 / 16 / 14.5 / 13s ⇒ 16s"
+        ]
+      },
+      {
+        "title": "W - Rocket Jump",
+        "items": [
+          "Ability Power Ratio: 80% ⇒ 120%"
+        ]
+      },
+      {
+        "title": "W - Silver Bolts",
+        "items": [
+          "Maximum Health Ratio: 4 / 4.5 / 5 / 5.5 / 6% ⇒ 3 / 3.5 / 4 / 4.5 / 5%"
+        ]
+      },
+      {
+        "title": "Passive - Crimson Pact",
+        "items": [
+          "Ability Power to Health Ratio: 160 ⇒ 130",
+          "Health to Ability Power Ratio: 3.33% ⇒ 2%"
+        ]
+      },
+      {
+        "title": "P - Shepherd of Souls",
+        "items": [
+          "Mistwalker Attack Damage Ratio: 15% ⇒ 20%",
+          "Mistwalker Arena Health Reduction: 30% ⇒ 20%"
+        ]
+      },
+      {
+        "title": "Items",
+        "items": [
+          "Consonance Healing Mana Ratio: 0.8% ⇒ 1.6%",
+          "Spellblade Bonus Armor Ratio: 0% ⇒ 25%",
+          "Icathian Bite Heal and Shield Power Ratio: 0% ⇒ 150%",
+          "Base Mana Regeneration: 0 ⇒ 500%",
+          "Ability Power Ratio per Missile: 8% ⇒ 7%",
+          "Healing: 20% maximum health ⇒ 16%"
+        ]
+      },
+      {
+        "title": "Systems",
+        "items": [
+          "Ranged Champion Bonus Ability Haste: 20 ⇒ 10"
+        ]
+      },
+      {
+        "title": "DJ Sona Interactive Music",
+        "items": [
+          "With each use of Sona's ability, the music will respond by \"unlocking\" an additional layer, building towards a full track.",
+          "Upon death, these layers will reset and go away. If you fire off your abilities again, you will build the tracks back up.",
+          "Upon using your R at levels 6, 11, and 16, your music changes state to play higher intensity playlists.",
+          "The interactive layers still persist across all levels.",
+          "We've also fixed the HUD mute and unmute button behavior that had been unreliable and unresponsive to work in similar manners with any other champions with mute-able music."
+        ]
+      },
+      {
+        "title": "Bugfixes & QoL Changes",
+        "items": [
+          "When Champ Select hostaging is confirmed after a game launches, a game termination vote will now be offered if the confirmation is within 60 seconds of game start, instead of only penalizing the offender after the match.",
+          "Fixed an issue impacting Illaoi W functionality when a spell shield was active."
+        ]
+      }
+    ],
+    "raw_text": "DJ Sona music fixes, some deliciously delectable skins, and the Winter Rift is back?! You must be on Santa Braum's nice list this year (we certainly are not). Welcome to Patch 26.23! Team Voice is coming to NA and OCE for tests, so give it a try if you want and let us know how it's performing. In gameplay changes land, we've got a bunch of changes to help out some champions who've been kept in some level of pro prison throughout the year. For Mayhem we have four new headliners joining the stage, we're giving turrets some experimental protection, and we have some boots to tanks, who have been struggling in the current set, alongside some balance changes, of course. Arena is also getting some light balance changes this patch. Looking for more information on all things League of Legends? Check out our community-run wiki here!Wrong patch notes? You can find the TFT patch notes here! Austin \"Riot wroadie\" Wright Erika \"Riot Cashmiir\" Haas Steven \"Riot sternest\" EarnestPatch HighlightsCafe Cuties Neeko, Cafe Cuties Zoe, and DJ Sona Ultimate Remix will be available November 18, 2026.Team Voice ChatTeam Voice Chat is coming to League this patch in North America and Oceania! It'll be enabled shortly after the patch goes live. We'll roll out to additional regions in future patches as we gain confidence in moderation capabilities and the overall quality of the experience.Team Voice is enabled during champion select and while in-game. Players can be in both Party & Team Voice channels simultaneously.Team Voice is available in all queues except for Classic.Team Voice can only be used with push-to-talk transmission. The default key for Team Voice PTT is \"C\", with Character Info moved to \"Z\" and expanding chat history moved to \"Ctrl + Z\". If these keys are already manually bound, they will not be overwritten, and settings will need to be configured manually.Five voice skins powered by Voicemod are included: Markus, Bexter, Tarys, Raghul, and Jayra. Voice skins are optional modifications that change how others hear you. When enabled, they can be applied to just team voice, or both party and team voice together.Ignore shotcalls from Raghul at your own peril.Added noise suppression to League's voice offerings, defaulted to on.Input gain calibration has been added to the voice option menu in the client. When testing local playback, adjust your microphone's physical position and gain until the calibration ring is inside the shaded area and glows gold. You can also sample how you will sound with voice skins!A report option for voice comms abuse has been added to all reporting menus.Players who are below Honor level 3 or voice restricted from a penalty will be able to join Team Voice to listen , but will not be able to speak in it.Winter MapSprinting down the Rift, With the full team on the way, Past those wards we fly, To make a great outplay—Yay! Jungle's smiting creeps, Wait that's my cannon, Time to open chat, \"Can we FF15?\"—AFK! It's winter in the northern hemisphere (though it sure doesn't feel like it in LA) and that means the Winter Map's back, y'all! To celebrate the return of the Winter Map, all winter legacy skins will be purchasable in the Shop once patch 26.23 goes live. Those skins will remain in the Shop through the Winter Map being on early next year, so grab ‘em while you can! We'll also have a new batch of winter-themed skins coming in Patch 26.24, in case you want a little more festivity.ChampionsAnnieAnnie has been underperforming a bit for a while now for the average player, so we're looking to give a little more fire-power and also help support her burning Tibbers build.R - Summon: TibbersTibbers Health: 1150 - 3500 (Scaling with Champion Level) (+50% AP) ⇒ 1275 - 4000 (Scaling with Champion Level) (+50% AP) (+150% Bonus HP)Tibbers Aura Damage per Second: 8 / 12 / 16 (+4% AP) ⇒ 10 / 15 / 20 (+4% AP)Tibbers Attack Damage: 30 / 45 / 60 (+10% AP) ⇒ 30 / 50 / 70 (+10% AP)AzirHello again, bird gang. We've been keeping an eye on Azir's performance as he shifts from PTA to Lethal Tempo usage. His buffs from 26.21 landed a little lower than expected, so we're giving him a little more love. Note that the attack range increase does not impact his attack range with soldiers—only when he's stuck with his own basic attacks!Base StatsAttack Range: 525 ⇒ 550W - Arise!On Hit / Attack Damage Ratio: 50% ⇒ 67%BardBard has been in a pretty weak state after pro focused nerfs earlier this year, and has stopped building AP entirely. So, we're giving him a little boost to his Q base damage and ratio.Q - Cosmic BindingDamage: 80 / 120 / 160 / 200 / 240 (+80% AP) ⇒ 80 / 125 / 170 / 215 / 260 (+100% AP)EzrealEzreal has been underperforming at most ranks this entire year, despite still being very meta in pro play. Now that we are in the post pro play season, we're giving him a few buffs to help him succeed more in your games at home.W - Essence FluxDamage: 80 / 135 / 190 / 245 / 300 (+100% bonus AD) (+90% AP) ⇒ 80 / 135 / 190 / 245 / 300 (+115% bonus AD) (+100% AP)R - Trueshot BarrageChampion Damage: 350 / 550 / 750 (+100% bonus AD) (+110% AP) ⇒ 350 / 600 / 850 (+110% bonus AD) (+120% AP)GalioGalio's been a bit weak lately, and we want to take the time to buff him, especially to help out his weaker AP bruiser-y builds rather than only helping his current heavy AP one.W - Shield of DurandShield Amount (Also affects R): 7.5 / 9 / 10.5 / 12 / 13.5% of his Max HP ⇒ 8 / 11 / 14 / 17 / 20% of his Max HPGnarLike Ezreal, Gnar may be a top pick for pros, but he hasn't been performing as well in the rest of skill brackets, so we're giving his throwing arm a buff to give him a helping hand.Q - Boomerang Throw/ Boulder TossMini Damage: 5 / 45 / 85 / 125 / 165 (+125% AD) ⇒ 5 / 45 / 85 / 125 / 165 (+135% AD)Mega Damage: 45 / 90 / 135 / 180 / 225 (+140% AD) ⇒ 45 / 90 / 135 / 180 / 225 (+150% AD)K'SanteK'Sante is another staple in pro play at Worlds, but he isn't nearly as performant for everyone else, especially in late game where he falls off a cliff unlike most tanks.W - Path MakerMana: 45 / 50 / 55 / 60 / 65 ⇒ 45Base Damage: 45 / 75 / 105 / 135 / 165 ⇒ 45 / 85 / 125 / 165 / 205All Out Charge Time Damage Increase: 10 / 27.5 / 45 / 62.5 / 80% damage ⇒ 10 / 26.25 / 42.5 / 58.75 / 75% damageLeBlancLeBlanc's damage is sitting a little too high, especially on her very dependable Q, so we're tamping down her scaling ratio to make her less oppressive, especially when snowballing.Q - Sigil of MaliceAbility Power Ratio (Both Initial and Mark): 40% AP ⇒ 35% APMaster YiWe've been keeping an eye on Master Yi for a few patches as the buffs, his Q Cooldown Refund, QoL adjustments, and jungle meta changes have settled. We think he's still a bit strong, and are tapping him down in a way that should mostly impact his crit build which has become his dominant play style, rather than his on-hit.Q - Alpha StrikeDamage: 20 / 40 / 60 / 80 / 100 (+70% AD) ⇒ 20 / 40 / 60 / 80 / 100 (+60% AD)Maximum Single Target Damage: 35 / 70 / 105 / 140 / 175 (+122.5% AD) ⇒ 35 / 70 / 105 / 140 / 175 (+105% AD). Reminder that this can also Critically Strike for bonus damage.MelMel's rework has landed directionally as we hoped as a moderate buff without affecting her ban rate. She's still a bit weaker than a standard champion and could use a little more firepower, so we're giving a little more strength to her Q and W.Q - Radiant BarrageSubsequent Bolt Damage: 5 / 10 / 15 / 20 / 25 (+8% AP) ⇒ 6 / 11 / 16 / 21 / 26 (+9% AP)Maximum Damage: 85 / 120 / 165 / 220 / 285 (+65 / 73 / 81 / 89 / 97% AP) ⇒ 90 / 126 / 172 / 228 / 294 (+70 / 79 / 88 / 97 / 106% AP)W - RebuttalShield: 50 / 80 / 110 / 140 / 170 (+50% AP) ⇒ 50 / 90 / 130 / 170 / 210 (+50% AP)Retaliation: 35 / 40 / 45 / 50 / 55 (+10% AP) ⇒ 35 / 45 / 55 / 65 / 75 (+10% AP)SyndraSyndra's stun feels a bit too available, so we're making it both more costly and higher cooldown early. These changes are also designed to make sure we're not pushing her into further reliance on high haste builds, and curb the ability to avoid mana investment.E - Scatter the WeakMana Cost: 50 ⇒ 60Cooldown: 15 ⇒ 17 / 16.5 / 16 / 15.5 / 15Vel'KozWe made a small error in Vel'Koz's math. He is very displeased with us. This won't have any realistic impact on his power level.R - Life Form Disintegration RayTotal Damage: 450 / 700 / 925 ⇒ 450 / 700 / 950ViNow that the pro season is over, we want to give Vi a little more strength to boost her numbers in the rest of the ladder.E - Relentless ForceDamage: 10 / 30 / 50 / 70 / 90 (+110% AD) (+100% AP) ⇒ 10 / 35 / 60 / 85 / 110 (+110% AD) (+100% AP)ItemsVoltaic CycloswordVoltaic has been a bit too dominant as both an all-in and a poke lethality item. All-inning power is of higher importance to assassin functionality than the raw poke it's providing, so we're tuning down its trigger damage.Firmament UniqueBonus Damage: [9% || 7%] target's current hp ⇒ [8% || 6%] target's current hpClassicChampions NEW - TalonThis Talon existed from 2011-2016 and was a much more straightforward burst assassin. He's to a targeted blink, a silence, and does not constantly front-flip over walls. He still deals a lot of damage, though.Passive - Mercy: Talon's basic attacks deal increased damage to crowd controlled enemiesQ - Noxian Diplomacy: Talon's next attack deals bonus damage. If they're a champion, they additionally take bonus damage over time.W - Rake: Talon throws out blades in a cone that damage and slow enemies on the way out and back inE - Cutthroat: Talon blinks behind his target. If they're an enemy, they're briefly silenced and he deals bonus damage to them for several secondsR - Shadow Assault: Talon turns invisible and sends out a ring of blades that damage all enemies around him. For the next few seconds he gains increased movement speed. Reactivating R or taking any offensive action removes the invisibility and pulls the blades back in, damaging enemies they hit. NEW - UdyrFrom 2009 to 2022 this version of Udyr roamed the rift, but for only a short amount of time did he do so with Innervating Locket. Don't worry, Locket is back, so you should buy it and receive your free wins. You should typically build him as an AD-stacker for Tiger Stance or a tanky front-line machine with Phoenix Stance.Passive - Monkey's Agility: Casting an ability gives Udyr a stack of Monkey's Agility, which gives him bonus movement and attack speed, up to a capQ - Tiger Stance: Udyr gains bonus attack speed for a short time and his first attack will deal bonus damage over time. While maintaining Tiger Stance, his attacks deal bonus damage.W - Turtle Stance: Udyr gains a shield. While maintaining Turtle Stance, he has bonus life stealE - Bear Stance: Udyr gains a burst of movement speed and can run through units. While maintaining Bear Stance, his first attack against each enemy will stun them. He can stun them again after a few seconds.R - Phoenix Stance: Udyr surrounds himself in flames for a few seconds, damaging nearby enemies. While maintainingPhoenix Stance, his first attack, and every third attack thereafter, damages all enemies in a cone in front of him. NEW - UrgotUrgot initially existed in this form from 2010-2017. Did you know that in the long past, there was an English-language community post talking about the future Urgot rework and mentioned a \"Light\" and \"Dark\" form as well as \"Shotgun knees.\" I'm pretty sure that's why the 2017 Urgot rework has shotgun knees, but who's to say? He's somewhat of an AD juggernaut. Manamune is very useful, as are tanky items like Frozen Heart, since his ultimate will place him right inside of the enemy team comp. Please don't swap in the enemy Alistar; it might lose you a game at WCG 2010.Passive - Zaun-Touched Bolt Augmenter: Urgot's attacks and Q debuff enemies he hits, reducing their damage for several secondsQ - Acid Hunter: Urgot fires a missile that damages the first enemy it hits. If it's aimed at an enemy afflicted with his E, it becomes heat-seeking instead of a skillshot.W - Terror Capacitor: Urgot gains a shield. While it holds, his attacks and Q slow enemies.E - Noxian Corrosive Charge: Urgot lobs a grenade that explodes to debuff enemies in the area, damaging them and shredding their armor over several seconds.R - Hyper-Kinetic Position Reverser: Urgot channels onto an enemy, suppressing them and gaining bonus resists. If the channel completes, they swap places and his enemy is slowed for a few seconds. NEW - XerathThis Xerath version did not last long, only existing from 2011-2014, but has a unique playstyle of becoming a siege tank, blasting enemies from far away while rooting himself in place. He's an AP artillery mage through and through.Passive - Ascended Form: Xerath gains a portion of his ability power as bonus armorQ - Arcanopulse: Xerath fires a beam of enemy, damaging all enemies in a lineW - Locus of Power: Xerath locks himself in place, gaining bonus magic penetration and bonus range on his abilities. If he inputs a move command, he ends Locus of Power and gains a short burst of movement speed.E - Mage Chains: Xerath damages and debuffs a target enemy. Landing a spell on a marked enemy stuns them.R - Arcane Barrage: Xerath blasts enemies in an area nearby. Arcane Barrage can be cast three times before going on cooldown.Bug FixesRestored voice-over to Swain's basic attacks and spell castsSwain no longer reveals himself from fog of war during his R - Ravenous FlockFixed Swain looking weird during knock-up crowd controlFixed Swain's Q - Decrepify having incorrect VFXVolibear's E - Majestic Roar is no longer visible in fog of warRestored voice-over to Elise's human form abilitiesFixed Elise looking weird during stun and knock-up crowd controlFixed Hecarim's E - Devastating Charge missing part of its SFXFixed Yorick's R - Omen of Death having incorrect VFXARAM: MayhemWe're back with more content and balance changes for ARAM Mayhem! Four new Headliners are hitting the stage, bringing new ways to play. Whether you're looking for a second chance at life with Arcade, protecting your team with La Ilusion, getting rich with Debonair, or finding the perfect Augment with Maestro, we're excited for you to enjoy the show. We've also been keeping an eye on how the new set is playing out and listening to your feedback. Turrets have been falling a little too quickly, barely slowing down enemies and buying little-to-no time for their teams. We're experimenting with turret playing and increasing their defenses so games don't end in a blink. Tanks have had a particularly tough time keeping up with the chaos, so we're introducing four new tank-focused Augments to help our beefier champions stay in the fight. We're also making another round of champion balance adjustments to give some struggling picks a helping hand while bringing down a few overperformers. Finally, we're dialing back Bouncing Bees and Boom and the Bass, which have been putting out a little more damage than we'd like. As always, thank you for playing and keep the feedback coming!ChampionsBrandDamage Taken: 110% ⇒ 105%EkkoTenacity: 20% ⇒ 10%GwenDamage Taken: 100% ⇒ 105%JaxDamage Taken: 97% ⇒ 100%Damage Dealt: 105% ⇒ 100%LuxShield Modifier: 80% ⇒ 100%SivirDamage Dealt: 93% ⇒ 95%Damage Taken: 105% ⇒ 100%YasuoTotal Attack Speed Increase: 2.5% ⇒ 0%YoneDamage Taken: 97% ⇒ 100%Damage Dealt: 105% ⇒ 100%ZaahenDamage Taken: 100% ⇒ 105%ZiggsDamage Taken: 120% ⇒ 110%Augments NEW FortifiedGain 20 Armor, then increase your bonus Armor by 25%. NEW Mystic GuardGain 20 Magic Resist, then increase your bonus Magic Resist by 25%. NEW Slime TimeEvery few seconds, Autocast a burst of slime from your body, dealing magic damage to nearby enemies. If you hit a champion, secrete a blob that heals you when walked over. NEW Steadfaster presenceGain bonus Armor, Magic Resist, and Tenacity. This bonus increases when you're below 40% maximum Health.Boom and the BassDamage: 50 - 200 + 50% AD + 30% AP ⇒ 50 - 175 + 40% AD + 25% APBouncing BeesBasic Attack Damage Percent: 50 - 100% ⇒ 60%SalvationCooldown: 90s ⇒ 70sHeadliners NEW ArcadeCollect Tokens by getting Takedowns. Cash in 4 Tokens to revive while dead. NEW DebonairAugments grant additional gold. NEW La IlusionAllies drop a candle on death. Pick it up to shield yourself and nearby allies. NEW MaestroAllows you to choose from 4 Augments.True DamagePrismatic Anvil: Capped at 1 per team per gameSuperfansBonus Experience: 30% ⇒ 60%SystemsTurret PlatingTurrets in Mayhem now have 120 Armor and 120 Magic Resistance, and no longer have their resists lowered as the game goes on. Outer and inhibitor Mayhem turrets now have Turret Plating. Plating separates the health bar into thirds, with destroyed plates giving 100g split among the team nearby. On plate destruction, the tower gets a Bulwark buff that grants 60-80 resists per nearby champion.BugfixesFixed a bug where Pantheon could ignore the pullback effect of Totentanz.Fixed a bug where Arcane Axiom was granting cooldown refund for ultimates that were not yet on cooldown.Fixed a bug where OK Boomerang was properly firing.Fixed a bug where Kindred would not receive the shield from Final Form.Fixed a bug where Yun Tal Wildarrows would not gain increased critical strike chance with Weapon of Destiny.Fixed a visual bug with the Bilgewater cannon and certain champions.Fixed a bug where Kled would get more haste than intended from Dashing.Fixed a bug where Nidalee could use Javelin Toss while in Cougar Form with Missile Split.Fixed a bug where Fiddlesticks Effigies were permanent with Glass Cannon.Fixed a bug where Syndra's Scatter the Weak did not work with Skilled Sniper.Fixed a bug where Anivia Q could be casted with no cooldown with Skilled Sniper.Fixed a bug with Circle of Death not dealing full damage if the user has omnivamp.Fixed a bug with the tooltip of ADAPt.Fixed a bug where Weapon of Destiny could not apply to unique items like Wooglet's Witchcap.Fixed a visual bug where certain dragon soul augments were missing VFX.Fixed a bug where Fire Fox has incorrect damage tooltips.ARAMChampionsKalistaDamage Dealt: 110% ⇒ 105%Damage Taken: 90% ⇒ 100%ArenaWe have a set of balance changes coming to Arena this patch as well, nerfing some of the strongest or most meta dominant champions, and buffing weaker ones and alternative play options (like AP Bel'veth and Tristana or Q Nuke Lulu)! We've also changed up some of the items to make sure that those of you interested in theorycrafting unique builds have some perplexing new options!ChampionsAnnieNote - Annie has non-Arena balance changes above that she will inherit! Her bear healthbar is gaining health per level and a bonus health ratio. Tibber's auto attacks are already modified in Arena, so that change is not carried over into Arena.R - Summon: TibbersTibbers Aura Base Damage: 15 / 20 / 25 ⇒ 10 / 15 / 20 (This now matches SR tuning)AzirNote - Azir has non-Arena balance changes above that he will inherit! His base attack range specifically is increasing from 525 to 550. His on hit modifier on his W is already modified in Arena to 100%, so that will not carry over into Arena.W - Arise!Bonus Attack Damage Ratio: 0% ⇒ 30%Bel'VethR - Endless BanquetAbility Power Ratio per Stack: 0% ⇒ 1%BraumPassive - Concussive BlowsStun Duration: 1.25 / 1.5 / 1.75s ⇒ 1 / 1.25 / 1.5sCho'GathR - FeastHealth per Stack: 100 / 150 / 200 ⇒ 80 / 120 / 160Kayn (Rhaast)Q - Reaping SlashMaximum Health Bonus Attack Damage Ratio: 2.5 ⇒ 1.5LuluQ - GlitterlanceSecond Hit Damage: Reduced by 25% ⇒ Increased by 25%NamiW - Ebb and FlowDamage Ability Power Ratio: 65% ⇒ 50%Base Damage: 30 ⇒ 25Base Heal: 40 ⇒ 30SeraphineQ - High NoteAbility Power Ratio: 40% ⇒ 50%SkarnerW - Seismic BastionCooldown: 9 / 8.75 / 8.5 / 8.25 / 8s ⇒ 9 / 8 / 7 / 6 / 5sSonaW - Aria of PerseveranceHeal Ability Power Ratio: 30% ⇒ 20%TaricE - DazzleCooldown: 19 / 17.5 / 16 / 14.5 / 13s ⇒ 16sTristanaW - Rocket JumpAbility Power Ratio: 80% ⇒ 120%VayneW - Silver BoltsMaximum Health Ratio: 4 / 4.5 / 5 / 5.5 / 6% ⇒ 3 / 3.5 / 4 / 4.5 / 5%VladimirPassive - Crimson PactAbility Power to Health Ratio: 160 ⇒ 130Health to Ability Power Ratio: 3.33% ⇒ 2%YorickP - Shepherd of SoulsMistwalker Attack Damage Ratio: 15% ⇒ 20%Mistwalker Arena Health Reduction: 30% ⇒ 20%ItemsDiadem of SongsConsonance Healing Mana Ratio: 0.8% ⇒ 1.6%Iceborn GauntletSpellblade Bonus Armor Ratio: 0% ⇒ 25%Nashor's ToothIcathian Bite Heal and Shield Power Ratio: 0% ⇒ 150%PerplexityBase Mana Regeneration: 0 ⇒ 500%RunecarverAbility Power Ratio per Missile: 8% ⇒ 7%Turbo ChemtankHealing: 20% maximum health ⇒ 16%SystemsArena Global BuffRanged Champion Bonus Ability Haste: 20 ⇒ 10Replay Download LimitThe replay download limit has been changed from 10 per hour to 50 per day.A few patches ago we instituted a download limit on replays to prevent large-scale abuse of downloaded replays by bad actors using vibecoded apps to scrape thousands upon thousands of replays. We opted for a time-based limit to still allow creators to make content, while preventing mass exploitative downloads. In order to make replays more accessible for community members that need them while still reducing risk to game integrity, we're shifting to a daily limit.DJ Sona Interactive MusicWe're updating DJ Sona's interactive music to get it more in-line with her original release. The music implementation from the original 2015 version was very resource intensive, and wasn't sustainable long-term. Which is why we released an optimization in 2018. But, since then we've made a variety of changes to how we implement music systems in League, and we've improved our optimization methods. Along with the Mythic Variant release, we're updating existing DJ Sona that, while not a 1:1 recreation of the original release, captures the intentions of the original music system. This will add the following features:With each use of Sona's ability, the music will respond by \"unlocking\" an additional layer, building towards a full track.Upon death, these layers will reset and go away. If you fire off your abilities again, you will build the tracks back up.Upon using your R at levels 6, 11, and 16, your music changes state to play higher intensity playlists.The interactive layers still persist across all levels.We've also fixed the HUD mute and unmute button behavior that had been unreliable and unresponsive to work in similar manners with any other champions with mute-able music.We're excited to share that this time, we're collaborating with a renowned American electronic music producer and DJ: underscores to bring Sona to the stage collaborating with True Damage, KDA, and Heartsteel.Bugfixes & QoL ChangesWhen Champ Select hostaging is confirmed after a game launches, a game termination vote will now be offered if the confirmation is within 60 seconds of game start, instead of only penalizing the offender after the match.Fixed an issue impacting Illaoi W functionality when a spell shield was active.Upcoming Skins & ChromasThe following skins will be released in this patch:Cafe Cuties Neeko & ZoeDJ Sona Ultimate RemixThe following chromas will be released this patch:Cafe Cuties Neeko Cafe Cuties Zoe"
   }
 ]
