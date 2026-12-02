@@ -3311,5 +3311,23 @@
       }
     ],
     "raw_text": "TL;DR: You can add bookmarks to your replays, Gauntlet: Glitched updates, assist changes, and bug fixes.HELLOOO everyone! Joy here to bring you the latest on patch 13.10. In this patch, you get a gun, you get a gun, everybody gets a gun. We’re bringing some fun updates to Gauntlet: Glitched, where Cypher’s Spycam and Skye’s Trailblazer gain some memorable abilities... among a number of other updates. Read on for more. 😀"
+  },
+  {
+    "version": "13.11",
+    "date": "2026-12-01",
+    "locale": "en-us",
+    "url": "https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-13-11",
+    "fetched_at": "2026-12-02T14:41:02.977Z",
+    "parser_version": "valorant-v1",
+    "content_hash": "352b3b5bb1847a8b",
+    "sections": [
+      {
+        "title": "Patch Notes",
+        "items": [
+          "Hey everyone, it’s Ash! It’s the last patch of the year and while it’s short, it’s important. Listen up.(PC only) On December 11th, we’re requiring all Ascendant and above players to have TPM and Secureboot enabled. And in early 2027, this will be expanded to more ranks, as we continue the battle against cheaters to maintain a healthy competitive landscape. There’s instructions below on how to enable it. We suggest doing it now before you have to later!Oh, and the Warden is being buffed. 🙂Have a happy holiday season, everyone. We’ll see you soon in 2027!"
+        ]
+      }
+    ],
+    "raw_text": "Hey everyone, it’s Ash! It’s the last patch of the year and while it’s short, it’s important. Listen up.(PC only) On December 11th, we’re requiring all Ascendant and above players to have TPM and Secureboot enabled. And in early 2027, this will be expanded to more ranks, as we continue the battle against cheaters to maintain a healthy competitive landscape. There’s instructions below on how to enable it. We suggest doing it now before you have to later!Oh, and the Warden is being buffed. 🙂Have a happy holiday season, everyone. We’ll see you soon in 2027!"
   }
 ]
